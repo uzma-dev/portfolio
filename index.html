@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uzma Habeeba Shaik — Portfolio</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- ══ NAV ══ -->
+  <nav id="navbar">
+    <a class="nav-logo" href="#hero">
+      <img class="nav-avatar" src="assets/uzma.jpg" alt="Uzma" />
+      <span>Uzma</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about" data-magnetic>About</a></li>
+      <li><a href="#skills" data-magnetic>Skills</a></li>
+      <li><a href="#experience" data-magnetic>Experience</a></li>
+      <li><a href="#projects" data-magnetic>Projects</a></li>
+      <li><a href="#achievements" data-magnetic>Achievements</a></li>
+      <li><a href="#contact" data-magnetic>Contact</a></li>
+    </ul>
+    <button class="nav-burger" id="burger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- ══ HERO ══ -->
+  <section id="hero">
+    <canvas id="particle-canvas"></canvas>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-tag" id="hero-tag">
+          <span class="tag-dot"></span> Open to opportunities
+        </div>
+        <h1 class="hero-name" id="hero-name">
+          <span class="line" data-line="Uzma">Uzma</span>
+          <span class="line italic" data-line="Habeeba">Habeeba</span>
+          <span class="line" data-line="Shaik">Shaik</span>
+        </h1>
+        <p class="hero-subtitle" id="hero-subtitle">
+          AI/ML engineer &amp; full-stack developer building intelligent systems — from real-time proctoring platforms to mental health AI, turning ideas into production-grade products.
+        </p>
+        <div class="hero-chips" id="hero-chips">
+          <span class="chip">LLMs &amp; RAG</span>
+          <span class="chip">Full-Stack</span>
+          <span class="chip">Computer Vision</span>
+          <span class="chip">Next.js</span>
+          <span class="chip">Gemini API</span>
+          <span class="chip">VIT '27</span>
+        </div>
+        <div class="hero-cta" id="hero-cta">
+          <a href="#projects" class="btn btn-primary" data-magnetic>View Projects</a>
+          <a href="#contact" class="btn btn-ghost" id="confetti-btn" data-magnetic>Let's Talk</a>
+        </div>
+      </div>
+
+      <div class="hero-photo-wrap" id="hero-photo">
+        <div class="hero-deco-ring"></div>
+        <div class="hero-photo-frame">
+          <img src="assets/uzma.jpg" alt="Uzma Habeeba Shaik" />
+        </div>
+        <div class="hero-float-card card-cgpa">
+          <span class="float-num">8.36</span>
+          <span class="float-label">CGPA · VIT</span>
+        </div>
+        <div class="hero-float-card card-prize">
+          <span class="float-num">🏆</span>
+          <span class="float-label">Hackathon Winner</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint" id="scroll-hint">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>scroll</span>
+    </div>
+  </section>
+
+  <!-- ══ ABOUT ══ -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="section-header">
+        <p class="section-label">Who I am</p>
+        <h2 class="section-title">Builder. Thinker.<br /><em>Problem Solver.</em></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text gs-reveal">
+          <p>I'm a second-year Information Technology student at VIT Vellore, deeply passionate about the intersection of AI and real-world impact. I build things that actually ship — from AI interview monitoring platforms serving concurrent recruitment sessions to award-winning mental health journaling apps.</p>
+          <p>My work spans the full stack: designing scalable ML pipelines, crafting responsive React dashboards, and engineering production-ready APIs. I believe great software isn't just functional — it's thoughtful.</p>
+          <p>When I'm not coding, you'll find me leading IEEE MTT-S VIT as Publicity Head, exploring Web3 through the SheFi Scholar program, and competing in hackathons.</p>
+          <div class="about-links">
+            <a class="about-link" href="mailto:shaikuzma2023@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              shaikuzma2023@gmail.com
+            </a>
+            <a class="about-link" href="https://linkedin.com/in/uzma-dev" target="_blank">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              linkedin.com/in/uzma-dev
+            </a>
+            <a class="about-link" href="https://github.com/uzma-dev" target="_blank">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+              github.com/uzma-dev
+            </a>
+            <a class="about-link" href="https://hashnode.com/@uzma2023" target="_blank">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M9 12h6M12 9v6"/></svg>
+              hashnode.com/@uzma2023
+            </a>
+          </div>
+        </div>
+        <div class="about-stats gs-reveal">
+          <div class="stat-card" data-count="8.36" data-suffix="/10" data-label="CGPA at VIT"></div>
+          <div class="stat-card" data-count="5" data-suffix="+" data-label="Projects Shipped"></div>
+          <div class="stat-card" data-count="200" data-suffix="+" data-label="Teams Beaten"></div>
+          <div class="stat-card" data-count="4" data-suffix="+" data-label="Awards &amp; Selections"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ SKILLS ══ -->
+  <section id="skills">
+    <div class="section-inner">
+      <div class="section-header gs-reveal">
+        <p class="section-label">What I work with</p>
+        <h2 class="section-title">Technical <em>Expertise</em></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group gs-reveal" data-delay="0">
+          <div class="skill-group-name sg-langs">Languages</div>
+          <div class="skill-pills">
+            <span class="skill-pill">Python</span><span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">TypeScript</span><span class="skill-pill">SQL</span>
+          </div>
+        </div>
+        <div class="skill-group gs-reveal" data-delay="0.1">
+          <div class="skill-group-name sg-ai">AI / ML</div>
+          <div class="skill-pills">
+            <span class="skill-pill">LLMs</span><span class="skill-pill">RAG</span>
+            <span class="skill-pill">LangChain</span><span class="skill-pill">Prompt Engineering</span>
+            <span class="skill-pill">Fine-tuning</span><span class="skill-pill">Scikit-learn</span>
+            <span class="skill-pill">Gemini API</span><span class="skill-pill">OpenAI API</span>
+            <span class="skill-pill">Hugging Face</span><span class="skill-pill">NLP</span>
+            <span class="skill-pill">Computer Vision</span>
+          </div>
+        </div>
+        <div class="skill-group gs-reveal" data-delay="0.15">
+          <div class="skill-group-name sg-web">Web &amp; Backend</div>
+          <div class="skill-pills">
+            <span class="skill-pill">React.js</span><span class="skill-pill">Next.js</span>
+            <span class="skill-pill">Node.js</span><span class="skill-pill">Express.js</span>
+            <span class="skill-pill">REST APIs</span><span class="skill-pill">WebSockets</span>
+            <span class="skill-pill">Tailwind CSS</span>
+          </div>
+        </div>
+        <div class="skill-group gs-reveal" data-delay="0.2">
+          <div class="skill-group-name sg-data">Databases &amp; Cloud</div>
+          <div class="skill-pills">
+            <span class="skill-pill">MongoDB</span><span class="skill-pill">MySQL</span>
+            <span class="skill-pill">Supabase</span><span class="skill-pill">SQLite</span>
+            <span class="skill-pill">Pinecone</span><span class="skill-pill">FAISS</span>
+            <span class="skill-pill">Firebase</span><span class="skill-pill">PySpark</span>
+            <span class="skill-pill">Pandas</span><span class="skill-pill">NumPy</span>
+          </div>
+        </div>
+        <div class="skill-group gs-reveal" data-delay="0.25">
+          <div class="skill-group-name sg-tools">Tools &amp; Concepts</div>
+          <div class="skill-pills">
+            <span class="skill-pill">Git</span><span class="skill-pill">Docker</span>
+            <span class="skill-pill">GitHub Actions</span><span class="skill-pill">Linux</span>
+            <span class="skill-pill">CI/CD</span><span class="skill-pill">System Design</span>
+            <span class="skill-pill">DSA</span><span class="skill-pill">Distributed Systems</span>
+            <span class="skill-pill">Agile</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ EXPERIENCE ══ -->
+  <section id="experience">
+    <div class="section-inner">
+      <div class="section-header gs-reveal">
+        <p class="section-label">Where I've worked</p>
+        <h2 class="section-title">Work <em>Experience</em></h2>
+      </div>
+      <div class="exp-card gs-reveal">
+        <div class="exp-left">
+          <div class="exp-year">2025</div>
+          <div class="exp-company">Jol Energy</div>
+          <div class="exp-location">Remote</div>
+        </div>
+        <div class="exp-right">
+          <div class="exp-badge">SDE Intern</div>
+          <h3 class="exp-title">Software Development Engineer Intern</h3>
+          <ul class="exp-bullets">
+            <li>Built and deployed a full-stack AI interview monitoring platform featuring real-time screen-sharing detection and behavioral anomaly analysis via Gemini API.</li>
+            <li>Integrated Web Speech API into production recruitment workflows serving concurrent candidate sessions.</li>
+            <li>Shipped directly to production — zero hand-holding, full ownership from day one.</li>
+          </ul>
+          <div class="exp-tags">
+            <span>Next.js</span><span>Gemini API</span><span>Supabase</span><span>Web Speech API</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PROJECTS ══ -->
+  <section id="projects">
+    <div class="section-inner">
+      <div class="section-header gs-reveal">
+        <p class="section-label">What I've built</p>
+        <h2 class="section-title">Featured <em>Projects</em></h2>
+      </div>
+      <div class="projects-grid">
+
+        <article class="project-card gs-reveal tilt-card" data-color="lavender">
+          <div class="project-card-top">
+            <div class="project-tag pt-lavender">AI · Monitoring</div>
+            <div class="project-links">
+              <a href="https://github.com/uzma-dev" target="_blank" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-emoji">🎯</div>
+          <h3 class="project-name">ProctorSense</h3>
+          <p class="project-stack">Next.js · Supabase · Gemini API · Web Speech API · Node.js</p>
+          <p class="project-desc">Full-stack AI proctoring platform with real-time screen-sharing detection, behavioral anomaly analysis, and speech monitoring. Scalable APIs and secure auth for concurrent candidate sessions.</p>
+          <div class="project-card-glow"></div>
+        </article>
+
+        <article class="project-card gs-reveal tilt-card" data-color="blush" data-delay="0.1">
+          <div class="project-card-top">
+            <div class="project-tag pt-blush">AI · Mental Health</div>
+            <div class="project-links">
+              <a href="https://github.com/uzma-dev" target="_blank" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-emoji">🧠</div>
+          <h3 class="project-name">MindJournal</h3>
+          <p class="project-stack">Python · React.js · Gemini API · Sentiment Analysis</p>
+          <p class="project-desc">AI journaling platform with personalized mood recommendations and longitudinal trend tracking. Voice-to-journal pipeline analyzes emotional tone and surfaces weekly behavioral patterns.</p>
+          <div class="prize-badge">🏆 2nd Prize — Shark Tech Hackathon 2026</div>
+          <div class="project-card-glow"></div>
+        </article>
+
+        <article class="project-card gs-reveal tilt-card" data-color="mint" data-delay="0.15">
+          <div class="project-card-top">
+            <div class="project-tag pt-mint">ML · Finance</div>
+            <div class="project-links">
+              <a href="https://github.com/uzma-dev" target="_blank" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-emoji">💳</div>
+          <h3 class="project-name">CreditAI</h3>
+          <p class="project-stack">React.js · Python · Scikit-learn · REST APIs</p>
+          <p class="project-desc">End-to-end ML pipeline for credit risk classification on imbalanced financial data. Real-time risk visualization dashboard for non-technical stakeholders.</p>
+          <div class="project-card-glow"></div>
+        </article>
+
+        <article class="project-card gs-reveal tilt-card" data-color="peach" data-delay="0.2">
+          <div class="project-card-top">
+            <div class="project-tag pt-peach">Audio · NLP</div>
+            <div class="project-links">
+              <a href="https://github.com/uzma-dev" target="_blank" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-emoji">🎙️</div>
+          <h3 class="project-name">ASR-Benchmark</h3>
+          <p class="project-stack">Python · Speech Recognition APIs · Audio Processing</p>
+          <p class="project-desc">Benchmarking framework to compare transcription accuracy across speech-to-text models. Automates WER/CER metric computation on diverse audio corpora.</p>
+          <div class="project-card-glow"></div>
+        </article>
+
+        <article class="project-card gs-reveal tilt-card" data-color="sky" data-delay="0.25">
+          <div class="project-card-top">
+            <div class="project-tag pt-sky">AI · AgriTech</div>
+            <div class="project-links">
+              <a href="https://github.com/uzma-dev" target="_blank" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-emoji">🌾</div>
+          <h3 class="project-name">Crop Advisor AI</h3>
+          <p class="project-stack">Multilingual Voice + Text AI · NLP</p>
+          <p class="project-desc">Multilingual AI crop recommendation platform for rural farmers — bridging the digital divide in Indian agriculture. Built in a hackathon sprint.</p>
+          <div class="prize-badge">✦ Special Mention — Samunnati × VIT 2026</div>
+          <div class="project-card-glow"></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ ACHIEVEMENTS ══ -->
+  <section id="achievements">
+    <div class="section-inner">
+      <div class="section-header gs-reveal">
+        <p class="section-label">Recognition &amp; Growth</p>
+        <h2 class="section-title">Achievements &amp; <em>Leadership</em></h2>
+      </div>
+      <div class="ach-list">
+        <div class="ach-item gs-reveal" data-delay="0"><div class="ach-icon ai-1">🏆</div><div class="ach-body"><div class="ach-name">2nd Prize — Shark Tech Hackathon</div><div class="ach-by">MindJournal AI · Beat 200+ teams</div></div><div class="ach-year">2026</div></div>
+        <div class="ach-item gs-reveal" data-delay="0.07"><div class="ach-icon ai-2">🌾</div><div class="ach-body"><div class="ach-name">Special Mention — Samunnati × VIT Hackathon</div><div class="ach-by">Multilingual Voice + Text AI Crop Recommendation</div></div><div class="ach-year">2026</div></div>
+        <div class="ach-item gs-reveal" data-delay="0.14"><div class="ach-icon ai-3">🤖</div><div class="ach-body"><div class="ach-name">IBM Generative AI for Software Developers</div><div class="ach-by">IBM / Coursera — Verified Certification</div></div><div class="ach-year">2026</div></div>
+        <div class="ach-item gs-reveal" data-delay="0.21"><div class="ach-icon ai-4">📦</div><div class="ach-body"><div class="ach-name">Amazon ML School</div><div class="ach-by">Selected for Amazon's competitive applied ML training program</div></div><div class="ach-year">2026</div></div>
+        <div class="ach-item gs-reveal" data-delay="0.28"><div class="ach-icon ai-5">🌐</div><div class="ach-body"><div class="ach-name">SheFi Scholar</div><div class="ach-by">Global Web3 — Blockchain, Decentralized Systems &amp; Web3 Dev</div></div><div class="ach-year">2026</div></div>
+        <div class="ach-item gs-reveal" data-delay="0.35"><div class="ach-icon ai-6">👩‍💼</div><div class="ach-body"><div class="ach-name">Publicity Head — IEEE MTT-S VIT · Dev Head — Standards Club</div><div class="ach-by">Vellore Institute of Technology</div></div><div class="ach-year">2025–Now</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ EDUCATION ══ -->
+  <section id="education">
+    <div class="section-inner">
+      <div class="section-header gs-reveal">
+        <p class="section-label">Academic background</p>
+        <h2 class="section-title">Education</h2>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-card gs-reveal" data-delay="0">
+          <div class="edu-emoji">🎓</div>
+          <div class="edu-school">Vellore Institute of Technology</div>
+          <div class="edu-degree">B.Tech · Information Technology</div>
+          <div class="edu-score-wrap"><span class="edu-score">8.36</span><span class="edu-score-unit">/10 CGPA</span></div>
+          <div class="edu-years">2023 – 2027 · Vellore, India</div>
+        </div>
+        <div class="edu-card gs-reveal" data-delay="0.1">
+          <div class="edu-emoji">📚</div>
+          <div class="edu-school">Narayana Junior College</div>
+          <div class="edu-degree">Class XII · MPC</div>
+          <div class="edu-score-wrap"><span class="edu-score">95.8</span><span class="edu-score-unit">% · Top Scorer</span></div>
+          <div class="edu-years">2020 – 2022 · Hyderabad, India</div>
+        </div>
+        <div class="edu-card gs-reveal" data-delay="0.2">
+          <div class="edu-emoji">⭐</div>
+          <div class="edu-school">Class X</div>
+          <div class="edu-degree">Secondary School</div>
+          <div class="edu-score-wrap"><span class="edu-score">10</span><span class="edu-score-unit">/10 GPA · Perfect</span></div>
+          <div class="edu-years">2020 · Hyderabad, India</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT ══ -->
+  <section id="contact">
+    <div class="section-inner">
+      <div class="section-header gs-reveal">
+        <p class="section-label">Get in touch</p>
+        <h2 class="section-title">Let's Build<br /><em>Something Together</em></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-left gs-reveal">
+          <p class="contact-intro">I'm always open to discussing new opportunities, collaborations, or just nerding out about AI. Whether you have a project in mind or want to say hello — my inbox is always open.</p>
+          <div class="contact-links-list">
+            <a class="contact-link" href="mailto:shaikuzma2023@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              shaikuzma2023@gmail.com
+            </a>
+            <a class="contact-link" href="https://linkedin.com/in/uzma-dev" target="_blank">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              linkedin.com/in/uzma-dev
+            </a>
+            <a class="contact-link" href="https://github.com/uzma-dev" target="_blank">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+              github.com/uzma-dev
+            </a>
+            <a class="contact-link" href="https://hashnode.com/@uzma2023" target="_blank">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M9 12h6M12 9v6"/></svg>
+              hashnode.com/@uzma2023
+            </a>
+            <a class="contact-link" href="tel:+919392639916">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.07 12a19.79 19.79 0 01-3.07-8.67A2 2 0 013 1.17h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              +91 93926 39916
+            </a>
+          </div>
+        </div>
+        <div class="contact-availability gs-reveal">
+          <div class="avail-header">
+            <span class="avail-dot"></span>
+            <span class="avail-status">Available for opportunities</span>
+          </div>
+          <div class="avail-title">Open to Work</div>
+          <p class="avail-text">2nd-year VIT student with real industry experience. Looking for exciting roles in AI/ML engineering, full-stack development, or research collaborations.</p>
+          <div class="avail-tags">
+            <span>AI/ML Roles</span><span>SDE Internships</span>
+            <span>Hackathons</span><span>Open Source</span><span>Research</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <span class="footer-name">Uzma Habeeba Shaik</span>
+    <span class="footer-copy">© 2026</span>
+    <span class="footer-fun">Built with determination lots of caffeine</span>
+  </footer>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
